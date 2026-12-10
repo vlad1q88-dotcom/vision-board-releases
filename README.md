@@ -1,2 +1,37 @@
-# vision-board-releases
-Vision Board — установщики для Windows и macOS
+# Vision Board
+
+Приложение для Windows и macOS: цели с фотографиями, план с задачами и дедлайнами, дневник благодарностей, галерея со слайдшоу, карта желаний и вишлист с экспортом в PDF.
+
+Все данные хранятся только на вашем компьютере. Приложение ничего не собирает и не отправляет в интернет.
+
+## Скачать
+
+- **Windows:** [Vision-Board-Setup.exe](https://github.com/vlad1q88-dotcom/vision-board-releases/releases/latest/download/Vision-Board-Setup.exe)
+- **macOS:** [Vision-Board.dmg](https://github.com/vlad1q88-dotcom/vision-board-releases/releases/latest/download/Vision-Board.dmg)
+
+## Установка на Windows
+
+Запустите `Vision-Board-Setup.exe`. Если появится окно SmartScreen «Система Windows защитила ваш компьютер», нажмите «Подробнее» → «Выполнить в любом случае».
+
+## Установка на macOS
+
+1. Откройте `Vision-Board.dmg` и перетащите значок «Vision Board» в папку «Программы» (Applications).
+2. Один раз откройте Терминал (⌘ + Пробел, наберите «Терминал»), вставьте строку ниже и нажмите Enter:
+
+   ```bash
+   xattr -cr "/Applications/Vision Board.app"
+   ```
+
+3. Запустите Vision Board как обычно.
+
+Без этой команды macOS покажет «Не удаётся открыть программу»: у приложения нет платной подписи Apple.
+
+## Пробный период и ключ
+
+Первые 7 дней с первого запуска — полный доступ. Потом приложение переходит в режим «только просмотр»: всё видно, резервную копию, PDF и PNG можно выгрузить, но изменять ничего нельзя. Данные не удаляются.
+
+Ключ, который снимает ограничения, можно купить в Telegram-боте [@visionboard2027_bot](https://t.me/visionboard2027_bot). Ключ разовый, для одного человека, на любом количестве ваших устройств.
+
+## Поддержка
+
+Вопросы, покупка ключа и возврат — в Telegram-боте [@visionboard2027_bot](https://t.me/visionboard2027_bot).
