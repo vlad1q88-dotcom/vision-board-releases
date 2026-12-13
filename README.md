@@ -6,16 +6,16 @@
 
 ## Скачать
 
-- **Windows:** [Vision-Board-Setup.exe](https://github.com/vlad1q88-dotcom/vision-board-releases/releases/latest/download/Vision-Board-Setup.exe)
-- **macOS:** [Vision-Board.dmg](https://github.com/vlad1q88-dotcom/vision-board-releases/releases/latest/download/Vision-Board.dmg)
+- **Windows:** [Vision-Board-Setup-RU.exe](https://github.com/vlad1q88-dotcom/vision-board-releases/releases/latest/download/Vision-Board-Setup-RU.exe)
+- **macOS:** [Vision-Board-RU.dmg](https://github.com/vlad1q88-dotcom/vision-board-releases/releases/latest/download/Vision-Board-RU.dmg)
 
 ## Установка на Windows
 
-Запустите `Vision-Board-Setup.exe`. Если появится окно SmartScreen «Система Windows защитила ваш компьютер», нажмите «Подробнее» → «Выполнить в любом случае».
+Запустите `Vision-Board-Setup-RU.exe`. Если появится окно SmartScreen «Система Windows защитила ваш компьютер», нажмите «Подробнее» → «Выполнить в любом случае».
 
 ## Установка на macOS
 
-1. Откройте `Vision-Board.dmg` и перетащите значок «Vision Board» в папку «Программы» (Applications).
+1. Откройте `Vision-Board-RU.dmg` и перетащите значок «Vision Board» в папку «Программы» (Applications).
 2. Один раз откройте Терминал (⌘ + Пробел, наберите «Терминал»), вставьте строку ниже и нажмите Enter:
 
    ```bash
